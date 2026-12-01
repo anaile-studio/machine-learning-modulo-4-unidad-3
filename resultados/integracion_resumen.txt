@@ -1,0 +1,3 @@
+Mejores parámetros: {'modelo__C': 0.1, 'modelo__class_weight': 'balanced'}
+F1 CV: 0.682
+AUC TEST: 0.93
