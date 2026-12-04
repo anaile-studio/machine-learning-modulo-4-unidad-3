@@ -1,0 +1,36 @@
+﻿LABORATORIO 03 - EVALUACIÓN DE MODELOS DE SEGMENTACIÓN
+
+Objetivo:
+Evaluar el efecto del desplazamiento y del tamaño de la
+máscara predicha mediante las métricas IoU y Dice.
+
+Experimento original:
+Con desplazamiento cero, IoU y Dice alcanzaron 1.000.
+Con desplazamiento 48, disminuyeron a 0.005 y 0.011.
+
+Experimento 1:
+Se modificaron los desplazamientos a 0, 4, 12 y 24.
+Con desplazamiento 24, IoU alcanzó 0.261 y Dice 0.415.
+
+Experimento 2:
+Se redujo el radio de la máscara predicha de 25 a 20.
+Sin desplazamiento, IoU alcanzó 0.641 y Dice 0.781.
+Con desplazamiento 24, disminuyeron a 0.210 y 0.347.
+
+Conclusión:
+Los resultados demuestran que la calidad de la segmentación
+depende tanto de la ubicación como del tamaño de la máscara
+predicha. El aumento del desplazamiento y la reducción del
+radio disminuyen la coincidencia con la máscara real.
+
+Dice presenta valores superiores a IoU cuando existe
+superposición parcial.
+
+La comparación directa del efecto del radio se realiza
+entre los experimentos 1 y 2, porque utilizan los mismos
+desplazamientos.
+
+Aplicación empresarial:
+Una segmentación incorrecta puede afectar la detección
+de defectos, la medición de superficies y los sistemas
+automatizados de control de calidad.
